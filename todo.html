@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Glass Student Form</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+    <div class="blob"></div>
+    <div class="blob"></div>
+
+    <div class="container">
+        <header>
+            <h2>STUDENT FORM</h2>
+        </header>
+        
+        <form id="studentForm">
+            <div class="input-grid">
+                <div class="field">
+                    <label>Name</label>
+                    <input type="text" id="name" placeholder="Full Name" required>
+                </div>
+                
+                <div class="field">
+                    <label>Age</label>
+                    <input type="number" id="age" placeholder="Age" required>
+                </div>
+
+                <div class="field">
+                    <label>Gender</label>
+                    <div class="radio-wrap">
+                        <label><input type="radio" name="gender" value="Male" checked> Male</label>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label>Course</label>
+                    <select id="course">
+                        <option value="" disabled selected>Select Programming Language</option>
+                        <optgroup label="Web Development">
+                            <option value="JavaScript">JavaScript</option>
+                            <option value="TypeScript">TypeScript</option>
+                            <option value="React JS">React JS</option>
+                            <option value="Next JS">Next JS</option>
+                        </optgroup>
+                        <optgroup label="Software & Data">
+                            <option value="Python">Python</option>
+                            <option value="Java">Java</option>
+                            <option value="C++">C++</option>
+                            <option value="Rust">Rust</option>
+                            <option value="Go">Go</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="field full-width">
+                    <label>E-mail</label>
+                    <input type="email" id="email" placeholder="example@email.com" required>
+                </div>
+            </div>
+
+            <button type="submit" id="saveBtn">Save Record</button>
+        </form>
+
+        <div class="table-container">
+            <table id="studentTable">
+                <thead>
+                    <tr>
+                        <th>NAME</th>
+                        <th>AGE</th>
+                        <th>COURSE</th>
+                        <th>GENDER</th>
+                        <th>EMAIL</th>
+                        <th>ACTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="todo.js"></script>
+</body>
+</html>
